@@ -20,22 +20,21 @@
 
 ## 수록 파일
 
-| 파일 | 설명 |
-| --- | --- |
-| [muse-agent-operations-kit.md](muse-agent-operations-kit.md) | Muse 운영 도입 키트 — 일본어 |
-| [muse-agent-operations-kit.en.md](muse-agent-operations-kit.en.md) | Muse 운영 도입 키트 — 영어 |
-| [defect-discovery-skill.en.md](defect-discovery-skill.en.md) | 결함 발견 스킬 — 4단계 중 1단계, 영어 |
-| [defect-fixing-verification-loop.en.md](defect-fixing-verification-loop.en.md) | 결함 수정·검증 절차 — 2~4단계, 영어 |
-| [CHANGELOG.md](CHANGELOG.md) | 버전별 변경 사항 |
-| [LICENSE](LICENSE) | MIT 라이선스 |
+| 문서 | 한국어 | 원문 |
+| --- | --- | --- |
+| Muse 운영 도입 키트 | [장별 읽기 가이드](muse-agent-operations-kit.ko.md) | [일본어](muse-agent-operations-kit.md) · [영어](muse-agent-operations-kit.en.md) |
+| 결함 발견 — 1단계 | [한국어 해설](defect-discovery-skill.ko.md) | [영어](defect-discovery-skill.en.md) |
+| 결함 수정·검증 — 2~4단계 | [한국어 해설](defect-fixing-verification-loop.ko.md) | [영어](defect-fixing-verification-loop.en.md) |
+| 변경 이력 | [한국어 번역](CHANGELOG.ko.md) | [원문](CHANGELOG.md) |
+| MIT 라이선스 | — | [LICENSE](LICENSE) |
 
-이 README는 한국어이며, 링크된 운영 키트와 스킬 문서는 위 표의 원문 언어로 제공됩니다.
+운영 키트와 두 스킬의 한국어 파일은 **절별 해설**이며, 문장 단위 완역이나 설치용 지시문이 아닙니다.
 
 ## Muse에서 시작하기
 
-1. [영어 도입 문서](muse-agent-operations-kit.en.md) 또는 [일본어 도입 문서](muse-agent-operations-kit.md)를 내려받아 자신의 **Muse 대화에 첨부**합니다.
-2. Muse에 문서 앞부분(§0)을 읽고, 이미 쓰고 있는 운영 규칙·기록·정기 작업부터 확인해 달라고 요청합니다. §0.3에 따라 각 항목을 **기존 방식 유지 / 기존 방식에 통합 / 새로 만들기**로 나눠 중복을 피합니다.
-3. 도입 로드맵(§14)의 **0단계와 1단계**부터 시작합니다. 개선 사항을 기록하고 실제 운영 규칙에 반영되는지 확인한 뒤, 효과와 비용을 보고 다음 단계로 넘어갈지 결정합니다.
+1. [한국어 읽기 가이드](muse-agent-operations-kit.ko.md)에서 **§0(기존 운영 방식 점검)**과 **§14(단계별 도입)**를 먼저 읽습니다.
+2. [영어 도입 문서](muse-agent-operations-kit.en.md) 또는 [일본어 도입 문서](muse-agent-operations-kit.md)를 Muse에 참고 자료로 전달하고, 기존 규칙·기록·정기 작업과 비교해 **변경 없이 제안만** 달라고 요청합니다.
+3. 필요한 절차 하나를 작은 작업에서 먼저 시험합니다. 운영 규칙·메모리 변경, 외부 전송, 예약 작업 추가는 문서 첨부와 별개로 승인합니다.
 
 한 번에 전부 도입할 필요는 없습니다. 단계마다 적용 범위·시험 기간·검토일을 미리 정하고, 운영 규모에 맞춰 점검 주기를 조정할 수 있습니다.
 
