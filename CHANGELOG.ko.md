@@ -2,7 +2,7 @@
 
 도입 키트의 버전과 변경 내용을 기록합니다. 버전 번호와 업데이트 날짜는 안내 사이트에도 표시합니다.
 
-[일본어 원문](https://github.com/Chisiki1/muse-agent-operations-kit/blob/7fa31e98f751333c447c263d185b42e9f53b3fca/CHANGELOG.md)
+[일본어 원문](https://github.com/Chisiki1/muse-agent-operations-kit/blob/80bc8accef96553eaf64670c755530a39a13c44e/CHANGELOG.md)
 
 ## 버전 2.0 — 2026-12-05
 
