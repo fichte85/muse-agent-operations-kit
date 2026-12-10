@@ -4,7 +4,7 @@
 
 이 저장소는 설치 프로그램이 아니라 **Muse에게 전달하는 안내 문서와 템플릿 모음**입니다. 이와 함께, 기존 코드의 잠재 결함을 찾고 수정·검증하기 위한 범용 스킬 문서 두 편을 제공합니다. 특정 사용자나 프로젝트에 의존하지 않습니다.
 
-[일본어·영어 원본 README](https://github.com/Chisiki1/muse-agent-operations-kit/blob/7fa31e98f751333c447c263d185b42e9f53b3fca/README.md)
+[일본어·영어 원본 README](https://github.com/Chisiki1/muse-agent-operations-kit/blob/80bc8acc/README.md)
 
 ## 목차
 
@@ -77,7 +77,7 @@
 
 ## 버전
 
-- 도입 키트: **v1.9** (2026-12-03)
+- 도입 키트: **v2.0** (2026-12-05)
 - 결함 관련 스킬: 2026-12-03에 발견과 수정·검증을 다루는 두 문서로 개편했습니다
 
 ## 라이선스
